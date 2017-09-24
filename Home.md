@@ -1,1 +1,10 @@
-Welcome to the techspecs wiki!
+- [System-wide variables](System-wide-variables)
+- [Use cases](Use-cases)
+- [States & transitions](States-&-transitions)
+- Workflows
+  - [Creating data entities](Creating-data-entities)
+  - [Cognitive computations](Cognitive-computations)
+  - [Cognitive arbitration](Cognitive-arbitration)
+- Special cases in details
+  - [Data inconsistency arbitration](Data-inconsistency-arbitration)
+  - [Cognitive arbitration system](Cognitive-arbitration-system)
