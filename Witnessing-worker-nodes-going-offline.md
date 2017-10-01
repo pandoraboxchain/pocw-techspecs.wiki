@@ -1,0 +1,5 @@
+Since Ethereum smart contracts can't track online/offline state of the workers (there is no way to implement call of some function after some period of time) we need a special workflow for tracking those workers who instead of doing cognitive work, data validation, cognitive validation and arbitration went offline due to different reasons.
+
+Some third-party witnesses (rewarded with some part of stake for the proper report of some offline worker) will be incentivized to track the state of the workers involved in some Cognitive contract execution. If one of workers fails to deliver update/results in time in form of transaction then it can be reported as offline/failed, be penalized and replaced with another worker.
+
+![Witnessing Sequence Diagram](http://www.plantuml.com/plantuml/proxy?src=https://github.com/pandoraboxchain/techspecs/raw/a1b38d9e7d088bcd3fa16b5603ba767ddc44360e/sequence_witnessing.plantuml)
