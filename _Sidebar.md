@@ -8,3 +8,4 @@
 - Special cases in details
   - [Data inconsistency arbitration](Data-inconsistency-arbitration)
   - [Cognitive arbitration system](Cognitive-arbitration-system)
+  - [Witnessing worker nodes going offline](Witnessing-worker-nodes-going-offline)
