@@ -1,6 +1,7 @@
 - [System-wide variables](System-wide-variables)
 - [Use cases](Use-cases)
 - [States & transitions](States-&-transitions)
+- [Data and files formats](Data-formats)
 - Workflows
   - [Creating data entities](Creating-data-entities)
   - [Cognitive computations](Cognitive-computations)
