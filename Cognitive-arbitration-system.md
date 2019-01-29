@@ -27,15 +27,15 @@
 
 # Use Cases
 
-![Cognitive Arbitration Use Cases](http://www.plantuml.com/plantuml/proxy?src=https://github.com/pandoraboxchain/techspecs/raw/ef1f542d3c7366533b60f4802ed5f1dfb8d7de65/use_cases_cognitive_arbitration.plantuml)
+![Cognitive Arbitration Use Cases](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/pandoraboxchain/techspecs/master/use_cases_cognitive_arbitration.plantuml)
 
 # Actors
 
-![Cognitive Arbitration Actors](http://www.plantuml.com/plantuml/proxy?src=https://github.com/pandoraboxchain/techspecs/raw/ef1f542d3c7366533b60f4802ed5f1dfb8d7de65/use_cases_cognitive_arbitration_actors.plantuml)
+![Cognitive Arbitration Actors](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/pandoraboxchain/techspecs/master/use_cases_cognitive_arbitration_actors.plantuml)
 
 # States
 
-![Actors State Diagram](http://www.plantuml.com/plantuml/proxy?src=https://github.com/pandoraboxchain/techspecs/raw/ef1f542d3c7366533b60f4802ed5f1dfb8d7de65/state_actors.plantuml)
+![Actors State Diagram](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/pandoraboxchain/techspecs/master/state_actors.plantuml)
 
 # Arbitration Stakes
 
@@ -55,9 +55,9 @@ Closed Arbitration Stake (CAS) is formed of:
 - Original Validator Node stake (increased worker stake required for becoming Validator)
 
 Public Arbitration Round is not started only if:
-- 3 Arbiter Nodes reached Verdict unanimously and Faulty Node does not applied for a Public Arbitration
+- 3 Arbiter Nodes reached Verdict unanimously and Faulty Node does not apply for a Public Arbitration
 
-In this case Stake is distributed as following:
+In this case, the Stake is distributed as follows:
 - True Node receives its stake back
 - The left amount is assigned to 3 Arbiter Nodes in the same proportion
 
