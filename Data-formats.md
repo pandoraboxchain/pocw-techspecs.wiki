@@ -1,6 +1,6 @@
 # IPFS files for contracts
 
-Data entity contracts link to corresponding file with metainformation stored in IPFS. These must be JSON files with the following format:
+Data entity contracts link to the corresponding file with meta information stored in IPFS. These must be JSON files with the following format:
 
 ## Kernels
 
