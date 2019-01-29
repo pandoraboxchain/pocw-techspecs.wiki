@@ -38,7 +38,7 @@ Thus,
     - Dataset Providers
 - Clients - they create and pay for cognitive work. They can also be simultaneously data providers
 
-![Use Cases Actors](http://www.plantuml.com/plantuml/proxy?src=https://github.com/pandoraboxchain/pocw-techspecs/raw/88ef8bf6fc674f9b12aed00a9f482fa202066d73/use_cases_actors.plantuml)
+![Use Cases Actors](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/pandoraboxchain/techspecs/master/use_cases_actors.plantuml)
 
 # Entities
 
@@ -53,11 +53,11 @@ Thus,
 
 ## Data Entities
 
-![Use Cases Data Entities](http://www.plantuml.com/plantuml/proxy?src=https://github.com/pandoraboxchain/pocw-techspecs/raw/88ef8bf6fc674f9b12aed00a9f482fa202066d73/use_cases_data_entities.plantuml)
+![Use Cases Data Entities](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/pandoraboxchain/techspecs/master/use_cases_data_entities.plantuml)
 
 ## Cognitive Work
 
-![Use Cases Data Entities](http://www.plantuml.com/plantuml/proxy?src=https://github.com/pandoraboxchain/pocw-techspecs/raw/88ef8bf6fc674f9b12aed00a9f482fa202066d73/use_cases_cognitive_work.plantuml)
+![Use Cases Data Entities](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/pandoraboxchain/techspecs/master/use_cases_cognitive_work.plantuml)
 
 ## Reviews & Plagiarism
 
